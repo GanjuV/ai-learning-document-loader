@@ -1,0 +1,53 @@
+id,name,age,city,department,salary
+1,Amit,28,Durham,Engineering,85000
+2,Neha,26,Raleigh,Design,72000
+3,Rahul,32,Chapel Hill,Product,98000
+4,Priya,29,Cary,Marketing,76000
+5,Ankit,35,Morrisville,Engineering,110000
+6,Kavya,27,Durham,HR,68000
+7,Rohan,31,Raleigh,Finance,95000
+8,Pooja,25,Chapel Hill,Support,62000
+9,Sachin,34,Cary,Engineering,105000
+10,Nisha,30,Morrisville,Product,90000
+11,Varun,28,Durham,Design,74000
+12,Megha,33,Raleigh,Engineering,102000
+13,Kunal,26,Chapel Hill,Support,60000
+14,Simran,29,Cary,Marketing,78000
+15,Deepak,36,Morrisville,Finance,115000
+16,Anjali,27,Durham,HR,69000
+17,Vikas,32,Raleigh,Engineering,99000
+18,Ritu,25,Chapel Hill,Design,71000
+19,Manish,34,Cary,Product,104000
+20,Preeti,30,Morrisville,Marketing,80000
+21,Nitin,29,Durham,Engineering,87000
+22,Swati,31,Raleigh,Finance,96000
+23,Arjun,28,Chapel Hill,Support,65000
+24,Sonal,26,Cary,Design,73000
+25,Harsh,35,Morrisville,Engineering,112000
+26,Divya,27,Durham,HR,70000
+27,Akash,33,Raleigh,Product,97000
+28,Neelam,29,Chapel Hill,Marketing,79000
+29,Sandeep,36,Cary,Engineering,108000
+30,Pankaj,32,Morrisville,Finance,101000
+31,Tina,25,Durham,Support,61000
+32,Rajat,34,Raleigh,Engineering,107000
+33,Isha,28,Chapel Hill,Design,75000
+34,Mohit,31,Cary,Product,94000
+35,Reena,29,Morrisville,HR,72000
+36,Saurabh,37,Durham,Engineering,118000
+37,Payal,26,Raleigh,Marketing,77000
+38,Karan,33,Chapel Hill,Finance,99000
+39,Aarti,30,Cary,Support,66000
+40,Yogesh,35,Morrisville,Engineering,113000
+41,Shilpa,27,Durham,Design,76000
+42,Aditya,31,Raleigh,Product,95000
+43,Pallavi,29,Chapel Hill,HR,71000
+44,Sunil,38,Cary,Finance,120000
+45,Komal,26,Morrisville,Marketing,74000
+46,Rakesh,34,Durham,Engineering,106000
+47,Monika,28,Raleigh,Design,77000
+48,Ayush,32,Chapel Hill,Product,98000
+49,Kirti,30,Cary,HR,73000
+50,Naveen,36,Morrisville,Engineering,114000
+51,Shreya,25,Durham,Support,60000
+52,Prakash,39,Raleigh,Finance,125000
